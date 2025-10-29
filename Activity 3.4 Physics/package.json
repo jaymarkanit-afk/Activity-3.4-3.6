@@ -1,0 +1,21 @@
+{
+  "name": "ITE-18 Activity 3.4 Physics",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "deploy": "vercel --prod"
+  },
+  "devDependencies": {
+    "vite": "^7.1.12"
+  },
+  "dependencies": {
+    "cannon": "^0.6.2",
+    "cannon-es": "^0.20.0",
+    "lil-gui": "^0.17.0",
+    "three": "^0.148.0",
+    "vercel": "^48.6.7"
+  }
+}
